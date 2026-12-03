@@ -48,3 +48,6 @@ next-env.d.ts
 /work-bg.mp4
 /public/work-bg.mp4
 .aimem/.cache/
+
+# design canvas asset exports (~90 MB) — kept out of the repo
+/docs/design/jamalakbara-assets/
